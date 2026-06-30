@@ -1,0 +1,14 @@
+<div class="container">
+  @for(recipe of recipes; track recipe.id) {
+     <div  class="cont"  (click)="Switch(recipe.id)" ><!--[routerLink]="["/product",recipe.id]" (click)="clicked(recipe.id)" -->
+      <img src={{recipe.image}} width="400px" height="221px" class="images">
+      <strong>recipe:</strong>
+      <p> {{recipe.recipe}}</p>
+      <span class="views">views {{recipe.views}}</span>
+      <!-- <div class="cont"></div> -->
+    </div>
+  }
+</div>
+
+
+
